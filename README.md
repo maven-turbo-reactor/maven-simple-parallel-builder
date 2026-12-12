@@ -10,16 +10,16 @@ To set up the extension
         <!-- https://github.com/maven-turbo-reactor/maven-simple-parallel-builder -->
         <groupId>com.github.seregamorph</groupId>
         <artifactId>maven-simple-parallel-builder</artifactId>
-        <version>0.6</version>
+        <version>0.7</version>
     </extension>
 </extensions>
 ```
 
 Sample usage
-```
+```shell
 ./mvn clean install -DskipTests=true
 # Don't forget to reduce the parallelism as all cores are loaded
-./mvnw surefire:test -b simple-parallel -T8
+./mvnw surefire:test -b simple-parallel -T4
 ```
 
 It's also possible to define prioritized modules to be built first. Add `groupId:artifactId` of the modules
