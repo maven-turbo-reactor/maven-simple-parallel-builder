@@ -40,3 +40,7 @@ Store the file at root of the project with name `.mvn/simple-parallel.json`. Sam
   ]
 }
 ```
+
+## Related projects
+[maven-timeline-extension](https://github.com/maven-turbo-reactor/maven-timeline-extension) generates a visual timeline
+report showing the effect of switching Maven builders.
