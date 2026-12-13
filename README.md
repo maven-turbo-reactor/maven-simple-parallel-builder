@@ -1,3 +1,7 @@
+
+[![Maven Central Version](https://img.shields.io/maven-central/v/com.github.seregamorph/maven-simple-parallel-builder?style=flat-square)](https://central.sonatype.com/artifact/com.github.seregamorph/maven-simple-parallel-builder/overview)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+
 ## simple-parallel Builder
 
 Executes the build with maximum parallelism, modules are not waiting for all dependencies to be resolved as it's
